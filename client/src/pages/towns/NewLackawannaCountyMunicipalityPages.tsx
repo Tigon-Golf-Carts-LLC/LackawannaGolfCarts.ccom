@@ -7,7 +7,7 @@ import { MapPin, Phone, Clock, Navigation, Car, DollarSign, ArrowRight } from "l
 import SEOHead from "@/components/SEOHead";
 import SchemaMarkup from "@/components/SchemaMarkup";
 import { useQuery } from "@tanstack/react-query";
-import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
+import { getHeroBackgroundStyle, createBenefitDescription, getHeroImageForOG } from "@/utils/backgroundImages";
 
 interface NewLackawannaCountyMunicipalityPageProps {
   municipalitySlug: string;
@@ -29,8 +29,8 @@ export function NewLackawannaCountyMunicipalityPage({ municipalitySlug }: NewLac
     return <div>Municipality not found</div>;
   }
 
-  const pageTitle = `${municipality.name} ${municipality.type} Golf Carts | Lackawanna County Golf Carts`;
-  const metaDescription = `Golf cart sales, rentals & service in ${municipality.name} ${municipality.type}, Lackawanna County, PA. EVOLUTION & DENAGO electric golf carts. Professional installation & maintenance.`;
+  const pageTitle = `Golf Carts in ${municipality.name} ${municipality.type}`;
+  const metaDescription = createBenefitDescription(`Golf cart sales, rentals & service in ${municipality.name} ${municipality.type}, Lackawanna County, PA - EVOLUTION & DENAGO electric golf carts with professional installation & maintenance.`);
 
   // Google Maps embed URL for the specific municipality in Lackawanna County
   const mapsUrl = `https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d50000!2d-75.6649!3d41.4993!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z${municipality.name.replace(' ', '%20')}%2C%20Lackawanna%20County%2C%20PA!5e0!3m2!1sen!2sus!4v1753817600000`;
@@ -42,7 +42,9 @@ export function NewLackawannaCountyMunicipalityPage({ municipalitySlug }: NewLac
         description={metaDescription}
         keywords={`${municipality.name} golf carts, ${municipality.name} ${municipality.type} PA, Lackawanna County golf cart sales, electric golf carts ${municipality.name}`}
         canonicalUrl={`https://lackawannagolfcarts.com${municipality.url}`}
-        ogImage="https://lackawannagolfcarts.com/assets/lackawanna-county-golf-carts-logo.png"
+        ogImage={getHeroImageForOG(`municipality-${municipality.slug}`)}
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
 
       {/* Hero Section */}

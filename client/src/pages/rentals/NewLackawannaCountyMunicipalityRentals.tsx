@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { MapPin, Phone, Clock, Calendar, Car, DollarSign, Star, CheckCircle } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
-import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
+import { getHeroBackgroundStyle, createBenefitDescription, getHeroImageForOG } from "@/utils/backgroundImages";
 
 interface NewLackawannaCountyMunicipalityRentalPageProps {
   municipalitySlug: string;
@@ -18,8 +18,8 @@ export function NewLackawannaCountyMunicipalityRentalPage({ municipalitySlug }: 
     return <div>Municipality not found</div>;
   }
 
-  const pageTitle = `Golf Cart Rentals in ${municipality.name} ${municipality.type} | Lackawanna County Golf Carts`;
-  const metaDescription = `Rent electric golf carts in ${municipality.name}, Lackawanna County, PA. Daily, weekly & monthly rates. Street-legal carts with professional delivery service. Reserve today!`;
+  const pageTitle = `Golf Cart Rentals in ${municipality.name}`;
+  const metaDescription = createBenefitDescription(`Rent electric golf carts in ${municipality.name}, Lackawanna County, PA - daily, weekly & monthly rates with street-legal carts and professional delivery service.`);
 
   // Google Maps embed URL for the specific municipality in Lackawanna County
   const mapsUrl = `https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d50000!2d-75.6649!3d41.4993!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z${municipality.name.replace(' ', '%20')}%2C%20Lackawanna%20County%2C%20PA!5e0!3m2!1sen!2sus!4v1753817600000`;
@@ -172,6 +172,13 @@ export function NewLackawannaCountyMunicipalityRentalPage({ municipalitySlug }: 
   return (
     <div className="min-h-screen bg-gray-50">
       <SEOHead 
+        title={pageTitle}
+        description={metaDescription}
+        keywords={`${municipality.name} golf cart rentals, ${municipality.name} electric golf carts, Lackawanna County rentals, PA golf cart rental`}
+        canonicalUrl={`https://lackawannagolfcarts.com/rentals/${municipality.slug}`}
+        ogImage={getHeroImageForOG(`rental-${municipality.slug}`)}
+        ogImageWidth="1200"
+        ogImageHeight="630" 
         title={pageTitle}
         description={metaDescription}
         keywords={`${municipality.name} golf cart rentals, ${municipality.name} ${municipality.type} rentals, Lackawanna County golf cart rental, electric golf cart rental ${municipality.name}`}
