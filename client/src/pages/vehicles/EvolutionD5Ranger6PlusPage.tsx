@@ -1,5 +1,6 @@
 import VehicleDetailPage from "@/components/VehicleDetailPage";
 import evolutionD5Ranger6PlusImage from "@assets/EVOLUTIOND5RANGER6PLUS_1751893159004_1753135350619.jpg";
+import { createBenefitDescription } from "@/utils/backgroundImages";
 
 export default function EvolutionD5Ranger6PlusPage() {
   return (
@@ -9,9 +10,9 @@ export default function EvolutionD5Ranger6PlusPage() {
       series="D5 RANGER"
       price="$11,595"
       image={evolutionD5Ranger6PlusImage}
-      seoTitle="EVOLUTION D5 RANGER 6 PLUS - Premium 6-Seat Golf Cart | Atlantic County Golf Carts"
-      seoDescription="Experience the EVOLUTION D5 RANGER 6 PLUS electric golf cart in Atlantic County, NJ. Extended 6-passenger seating with premium comfort and enhanced features."
-      seoKeywords="EVOLUTION D5 RANGER 6 PLUS, 6-seat golf cart, extended seating, Atlantic County, New Jersey"
+      seoTitle="EVOLUTION D5 RANGER 6 PLUS"
+      seoDescription={createBenefitDescription("Experience the EVOLUTION D5 RANGER 6 PLUS electric golf cart in Lackawanna County, PA - extended 6-passenger seating with premium comfort and enhanced features.")}
+      seoKeywords="EVOLUTION D5 RANGER 6 PLUS, 6-seat golf cart, extended seating, Lackawanna County, Pennsylvania"
       canonicalUrl="https://lackawannagolfcarts.com/vehicles/evolution-d5-ranger-6-plus"
       seats="6"
       range="40 miles"

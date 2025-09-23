@@ -1,5 +1,6 @@
 import VehicleDetailPage from "@/components/VehicleDetailPage";
 import evolutionD6MaxXT4Image from "@assets/EVOLUTIOND6MAXXT4_1751893159005_1753135437836.jpg";
+import { createBenefitDescription } from "@/utils/backgroundImages";
 
 export default function EvolutionD6MaxXt4Page() {
   return (
@@ -9,9 +10,9 @@ export default function EvolutionD6MaxXt4Page() {
       series="D6 MAX"
       price="$15,595"
       image={evolutionD6MaxXT4Image}
-      seoTitle="EVOLUTION D6 MAX XT4 - High-Performance Golf Cart | Atlantic County Golf Carts"
-      seoDescription="Experience the EVOLUTION D6 MAX XT4 electric golf cart in Atlantic County, NJ. High-performance 4-passenger vehicle with advanced technology and premium features."
-      seoKeywords="EVOLUTION D6 MAX XT4, high-performance golf cart, advanced technology, Atlantic County, New Jersey"
+      seoTitle="EVOLUTION D6 MAX XT4"
+      seoDescription={createBenefitDescription("Experience the EVOLUTION D6 MAX XT4 electric golf cart in Lackawanna County, PA - high-performance 4-passenger vehicle with advanced technology and premium features.")}
+      seoKeywords="EVOLUTION D6 MAX XT4, high-performance golf cart, advanced technology, Lackawanna County, Pennsylvania"
       canonicalUrl="https://lackawannagolfcarts.com/vehicles/evolution-d6-max-xt4"
       seats="4"
       range="50 miles"

@@ -1,5 +1,6 @@
 import VehicleDetailPage from "@/components/VehicleDetailPage";
 import denagoEvCityImage from "@assets/DENAGONEVCITY_1751893047472_1753135231313.jpg";
+import { createBenefitDescription } from "@/utils/backgroundImages";
 
 export default function DenagoEvCityPage() {
   return (
@@ -9,8 +10,8 @@ export default function DenagoEvCityPage() {
       series="EV CITY"
       price="$15,000"
       image={denagoEvCityImage}
-      seoTitle="DENAGO EV CITY - Urban Electric Golf Cart | Lackawanna County Golf Carts"
-      seoDescription="Discover the DENAGO EV CITY electric golf cart in Luzerne County, PA. Street legal ready urban mobility with sleek design and efficient performance. Sales, service & delivery."
+      seoTitle="DENAGO EV CITY"
+      seoDescription={createBenefitDescription("Discover the DENAGO EV CITY electric golf cart in Lackawanna County, PA - street legal ready urban mobility with sleek design and efficient performance.")}
       seoKeywords="DENAGO EV CITY, urban electric golf cart, street legal golf cart, Lackawanna County, Pennsylvania, electric vehicle"
       canonicalUrl="https://lackawannagolfcarts.com/vehicles/denago-ev-city"
       seats="2"

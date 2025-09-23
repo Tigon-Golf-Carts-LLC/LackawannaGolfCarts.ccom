@@ -1,5 +1,6 @@
 import VehicleDetailPage from "@/components/VehicleDetailPage";
 import evolutionClassic4PlusImage from "@assets/EVOLUTIONCLASSIC4PLUS_1751893115779_1753135231314.jpg";
+import { createBenefitDescription } from "@/utils/backgroundImages";
 
 export default function EvolutionClassic4PlusPage() {
   return (
@@ -9,9 +10,9 @@ export default function EvolutionClassic4PlusPage() {
       series="CLASSIC"
       price="$6,995"
       image={evolutionClassic4PlusImage}
-      seoTitle="EVOLUTION CLASSIC 4 PLUS - Traditional Golf Cart | Atlantic County Golf Carts"
-      seoDescription="Experience the EVOLUTION CLASSIC 4 PLUS electric golf cart in Atlantic County, NJ. Traditional 4-passenger golf cart with classic design and reliable performance."
-      seoKeywords="EVOLUTION CLASSIC 4 PLUS, traditional golf cart, classic design, Atlantic County, New Jersey"
+      seoTitle="EVOLUTION CLASSIC 4 PLUS"
+      seoDescription={createBenefitDescription("Experience the EVOLUTION CLASSIC 4 PLUS electric golf cart in Lackawanna County, PA - traditional 4-passenger golf cart with classic design and reliable performance.")}
+      seoKeywords="EVOLUTION CLASSIC 4 PLUS, traditional golf cart, classic design, Lackawanna County, Pennsylvania"
       canonicalUrl="https://lackawannagolfcarts.com/vehicles/evolution-classic-4-plus"
       seats="4"
       range="35 miles"

@@ -1,5 +1,6 @@
 import VehicleDetailPage from "@/components/VehicleDetailPage";
 import denagoEvRoverXLImage from "@assets/DENAGONEVROVERXL_1751893047473_1753135231313.jpg";
+import { createBenefitDescription } from "@/utils/backgroundImages";
 
 export default function DenagoEvRoverXlPage() {
   return (
@@ -9,9 +10,9 @@ export default function DenagoEvRoverXlPage() {
       series="EV ROVER"
       price="$9,995"
       image={denagoEvRoverXLImage}
-      seoTitle="DENAGO EV ROVER XL - Luxury Family Golf Cart | Atlantic County Golf Carts"
-      seoDescription="Discover the DENAGO EV ROVER XL electric golf cart in Atlantic County, NJ. 6-passenger seating with luxury interior and advanced safety features."
-      seoKeywords="DENAGO EV ROVER XL, luxury golf cart, 6-passenger, Atlantic County, New Jersey, family vehicle"
+      seoTitle="DENAGO EV ROVER XL"
+      seoDescription={createBenefitDescription("Discover the DENAGO EV ROVER XL electric golf cart in Lackawanna County, PA - 6-passenger seating with luxury interior and advanced safety features.")}
+      seoKeywords="DENAGO EV ROVER XL, luxury golf cart, 6-passenger, Lackawanna County, Pennsylvania, family vehicle"
       canonicalUrl="https://lackawannagolfcarts.com/vehicles/denago-ev-rover-xl"
       seats="6"
       range="50 miles"

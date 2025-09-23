@@ -1,5 +1,6 @@
 import VehicleDetailPage from "@/components/VehicleDetailPage";
 import denagoEvNomadXLImage from "@assets/DENAGONEVNOMADXL_1751893047472_1753135231313.jpg";
+import { createBenefitDescription } from "@/utils/backgroundImages";
 
 export default function DenagoEvNomadXlPage() {
   return (
@@ -9,9 +10,9 @@ export default function DenagoEvNomadXlPage() {
       series="EV NOMAD"
       price="$8,495"
       image={denagoEvNomadXLImage}
-      seoTitle="DENAGO EV NOMAD XL - Extended Adventure Golf Cart | Atlantic County Golf Carts"
-      seoDescription="Experience the DENAGO EV NOMAD XL electric golf cart in Atlantic County, NJ. Extended range premium off-road package with enhanced cargo space."
-      seoKeywords="DENAGO EV NOMAD XL, extended range golf cart, premium off-road, Atlantic County, New Jersey"
+      seoTitle="DENAGO EV NOMAD XL"
+      seoDescription={createBenefitDescription("Experience the DENAGO EV NOMAD XL electric golf cart in Lackawanna County, PA - extended range premium off-road package with enhanced cargo space.")}
+      seoKeywords="DENAGO EV NOMAD XL, extended range golf cart, premium off-road, Lackawanna County, Pennsylvania"
       canonicalUrl="https://lackawannagolfcarts.com/vehicles/denago-ev-nomad-xl"
       seats="4"
       range="55 miles"

@@ -1,5 +1,6 @@
 import VehicleDetailPage from "@/components/VehicleDetailPage";
 import evolutionCarrier6PlusImage from "@assets/EVOLUTIONCARRIER6PLUS_1751893115778_1753135231314.jpg";
+import { createBenefitDescription } from "@/utils/backgroundImages";
 
 export default function EvolutionCarrier6PlusPage() {
   return (
@@ -9,8 +10,8 @@ export default function EvolutionCarrier6PlusPage() {
       series="CARRIER"
       price="$9,595"
       image={evolutionCarrier6PlusImage}
-      seoTitle="EVOLUTION CARRIER 6 PLUS - Utility Golf Cart | Lackawanna County Golf Carts"
-      seoDescription="Discover the EVOLUTION CARRIER 6 PLUS electric golf cart in Luzerne County, PA. 6-passenger utility vehicle with enhanced cargo capacity and work features."
+      seoTitle="EVOLUTION CARRIER 6 PLUS"
+      seoDescription={createBenefitDescription("Discover the EVOLUTION CARRIER 6 PLUS electric golf cart in Lackawanna County, PA - 6-passenger utility vehicle with enhanced cargo capacity and work features.")}
       seoKeywords="EVOLUTION CARRIER 6 PLUS, utility golf cart, 6-passenger, cargo capacity, Lackawanna County, Pennsylvania"
       canonicalUrl="https://lackawannagolfcarts.com/vehicles/evolution-carrier-6-plus"
       seats="6"

@@ -1,5 +1,6 @@
 import VehicleDetailPage from "@/components/VehicleDetailPage";
 import evolutionD5Maverick4PlusImage from "@assets/EVOLUTIOND5MAVERICK4PLUS_1751893115781_1753135350621.jpg";
+import { createBenefitDescription } from "@/utils/backgroundImages";
 
 export default function EvolutionD5Maverick4PlusPage() {
   return (
@@ -9,8 +10,8 @@ export default function EvolutionD5Maverick4PlusPage() {
       series="D5 MAVERICK"
       price="$9,995"
       image={evolutionD5Maverick4PlusImage}
-      seoTitle="EVOLUTION D5 MAVERICK 4 PLUS - Sport Golf Cart | Lackawanna County Golf Carts"
-      seoDescription="Discover the EVOLUTION D5 MAVERICK 4 PLUS electric golf cart in Luzerne County, PA. Sport-oriented 4-passenger vehicle with enhanced performance and agility."
+      seoTitle="EVOLUTION D5 MAVERICK 4 PLUS"
+      seoDescription={createBenefitDescription("Experience the EVOLUTION D5 MAVERICK 4 PLUS electric golf cart in Lackawanna County, PA - sport-oriented 4-passenger vehicle with enhanced performance and agility.")}
       seoKeywords="EVOLUTION D5 MAVERICK 4 PLUS, sport golf cart, performance vehicle, Lackawanna County, Pennsylvania"
       canonicalUrl="https://lackawannagolfcarts.com/vehicles/evolution-d5-maverick-4-plus"
       seats="4"
