@@ -178,12 +178,7 @@ export function NewLackawannaCountyMunicipalityRentalPage({ municipalitySlug }: 
         canonicalUrl={`https://lackawannagolfcarts.com/rentals/${municipality.slug}`}
         ogImage={getHeroImageForOG(`rental-${municipality.slug}`)}
         ogImageWidth="1200"
-        ogImageHeight="630" 
-        title={pageTitle}
-        description={metaDescription}
-        keywords={`${municipality.name} golf cart rentals, ${municipality.name} ${municipality.type} rentals, Lackawanna County golf cart rental, electric golf cart rental ${municipality.name}`}
-        canonicalUrl={`https://lackawannagolfcarts.com/rentals/${municipality.slug}`}
-        ogImage="https://lackawannagolfcarts.com/assets/lackawanna-county-golf-carts-logo.png"
+        ogImageHeight="630"
       />
 
       {/* Hero Section */}
