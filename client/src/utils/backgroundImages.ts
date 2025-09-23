@@ -71,3 +71,17 @@ export function getCTABackgroundStyle(seed: string): React.CSSProperties {
     backgroundRepeat: 'no-repeat'
   };
 }
+
+/**
+ * Extracts just the image URL from a hero background style for use in Open Graph metadata
+ */
+export function getHeroImageForOG(seed: string): string {
+  return getRandomBackgroundImage(seed);
+}
+
+/**
+ * Creates a benefit-driven meta description that ends with the phone number
+ */
+export function createBenefitDescription(benefit: string): string {
+  return `${benefit} Call 1-844-844-6638.`;
+}

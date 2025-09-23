@@ -7,16 +7,20 @@ interface SEOHeadProps {
   canonicalUrl?: string;
   townName?: string;
   ogImage?: string;
+  ogImageWidth?: string;
+  ogImageHeight?: string;
   ogType?: string;
 }
 
 export default function SEOHead({ 
   title, 
   description, 
-  keywords = "golf carts, Luzerne County, electric golf carts, golf cart sales, golf cart service", 
+  keywords = "golf carts, Lackawanna County, electric golf carts, golf cart sales, golf cart service", 
   canonicalUrl,
   townName,
   ogImage = "/attached_assets/Lackawanna County Golf Carts_1753809066045.png",
+  ogImageWidth = "1200",
+  ogImageHeight = "630",
   ogType = "website"
 }: SEOHeadProps) {
   useEffect(() => {
@@ -98,6 +102,8 @@ export default function SEOHead({
     updateOGTag("og:description", description);
     updateOGTag("og:type", ogType);
     updateOGTag("og:image", `https://lackawannagolfcarts.com${ogImage}`);
+    updateOGTag("og:image:width", ogImageWidth);
+    updateOGTag("og:image:height", ogImageHeight);
     updateOGTag("og:site_name", "Lackawanna County Golf Carts");
     updateOGTag("og:locale", "en_US");
     if (canonicalUrl) {
