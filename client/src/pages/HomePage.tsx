@@ -11,7 +11,7 @@ import OrganizationSchema from "@/components/OrganizationSchema";
 import SEOHead from "@/components/SEOHead";
 import AllSchemas from "@/components/schema/AllSchemas";
 import { NEW_LACKAWANNA_COUNTY_MUNICIPALITIES, type Municipality } from "@/data/newLackawannaCountyMunicipalities";
-import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
+import { getHeroBackgroundStyle, getHeroImageForOG, createBenefitDescription } from "@/utils/backgroundImages";
 
 export default function HomePage() {
   const { data: vehicles } = useQuery<Vehicle[]>({
@@ -24,11 +24,13 @@ export default function HomePage() {
     <div className="min-h-screen">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Lackawanna County Golf Carts - Premier Electric Golf Cart Dealership in Pennsylvania"
-        description="Discover premium electric golf carts from Denago and Evolution at Lackawanna County Golf Carts. Expert sales, service, rentals, and financing throughout Lackawanna County, PA."
+        title="Lackawanna County Golf Carts - Premier Pennsylvania Dealership"
+        description={createBenefitDescription("Discover premium electric golf carts from Denago and Evolution at Lackawanna County Golf Carts with expert sales, service, rentals, and financing throughout Lackawanna County, PA.")}
         keywords="golf carts Lackawanna County PA, electric golf carts Pennsylvania, Denago golf carts, Evolution golf carts, golf cart sales service rentals"
         canonicalUrl="https://lackawannagolfcarts.com/"
-        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
+        ogImage={getHeroImageForOG("home")}
+        ogImageWidth="1200"
+        ogImageHeight="630"
         ogType="website"
       />
       <AllSchemas 

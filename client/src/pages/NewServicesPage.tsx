@@ -4,7 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { Wrench, Battery, Paintbrush, Shield, Clock, CheckCircle, Phone, Mail, MapPin } from "lucide-react";
 import { Link } from "wouter";
 import SEOHead from "@/components/SEOHead";
-import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
+import { getHeroBackgroundStyle, getHeroImageForOG, createBenefitDescription } from "@/utils/backgroundImages";
 
 export default function NewServicesPage() {
   const services = [
@@ -41,11 +41,13 @@ export default function NewServicesPage() {
   return (
     <>
       <SEOHead 
-        title="Golf Cart Services & Repair | Montgomery County Golf Carts"
-        description="Professional golf cart services including maintenance, repair, battery service, and custom modifications. Serving Montgomery County, PA with certified technicians."
-        keywords="golf cart service, golf cart repair, battery replacement, maintenance, Montgomery County"
-        canonicalUrl="https://montcogolfcarts.com/services"
-        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
+        title="Professional Golf Cart Services"
+        description={createBenefitDescription("Expert golf cart maintenance, repair, battery service, and custom modifications throughout Lackawanna County, PA with certified technicians.")}
+        keywords="golf cart service, golf cart repair, battery replacement, maintenance, Lackawanna County"
+        canonicalUrl="https://lackawannagolfcarts.com/services"
+        ogImage={getHeroImageForOG("services")}
+        ogImageWidth="1200"
+        ogImageHeight="630"
         ogType="website"
       />
       

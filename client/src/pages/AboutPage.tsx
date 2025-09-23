@@ -5,7 +5,7 @@ import { Users, Award, MapPin, Clock, Heart, Target } from "lucide-react";
 import SEOHead from "@/components/SEOHead";
 import OrganizationSchema from "@/components/OrganizationSchema";
 import AllSchemas from "@/components/schema/AllSchemas";
-import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
+import { getHeroBackgroundStyle, getHeroImageForOG, createBenefitDescription } from "@/utils/backgroundImages";
 
 export default function AboutPage() {
   const teamMembers = [
@@ -42,10 +42,14 @@ export default function AboutPage() {
     <div className="min-h-screen bg-white">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="About Lackawanna County Golf Carts - Premier Golf Cart Dealership Since 2008"
-        description="Learn about Lackawanna County Golf Carts, Pennsylvania's premier golf cart dealership since 2008. Expert team, authorized Denago and Evolution dealer with comprehensive service."
+        title="About Lackawanna County Golf Carts"
+        description={createBenefitDescription("Learn about Lackawanna County Golf Carts, Pennsylvania's premier golf cart dealership since 2008 with expert team, authorized Denago and Evolution dealer with comprehensive service.")}
         keywords="about Lackawanna County Golf Carts, golf cart dealership Pennsylvania, Denago Evolution dealer, golf cart service team"
         canonicalUrl="https://lackawannagolfcarts.com/about"
+        ogImage={getHeroImageForOG("about")}
+        ogImageWidth="1200"
+        ogImageHeight="630"
+        ogType="website"
       />
       <AllSchemas 
         pageType="about" 

@@ -4,7 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { MapPin, Phone, Clock, Star, Facebook, ExternalLink, Youtube } from "lucide-react";
 import { Link } from "wouter";
 import SEOHead from "@/components/SEOHead";
-import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
+import { getHeroBackgroundStyle, getHeroImageForOG, createBenefitDescription } from "@/utils/backgroundImages";
 import { NEW_LACKAWANNA_COUNTY_MUNICIPALITIES } from "@/data/newLackawannaCountyMunicipalities";
 
 export default function ShowroomPage() {
@@ -52,11 +52,13 @@ export default function ShowroomPage() {
   return (
     <>
       <SEOHead 
-        title="Lackawanna County Golf Carts Showrooms | TIGON Golf Cart Sales PA"
-        description="Visit our TIGON Golf Carts showrooms serving Lackawanna County PA. Complete DENAGO and EVOLUTION golf cart lineup with expert service across all 19 municipalities."
+        title="Lackawanna County Golf Carts LSV Showrooms"
+        description={createBenefitDescription("Visit our professional TIGON Golf Carts showrooms in Pennsylvania with complete DENAGO and EVOLUTION golf cart lineup and expert service across all Lackawanna County municipalities.")}
         keywords="Lackawanna County golf carts, TIGON golf carts showroom, golf cart dealership Pennsylvania, DENAGO EVOLUTION Lackawanna County, Scranton golf carts"
         canonicalUrl="https://lackawannagolfcarts.com/showroom"
-        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_7zUe5Lu4Q5y7tCLWthTNUg_X4G12-7lSBK0VDHDYkTBEA_1753809417448.png"
+        ogImage={getHeroImageForOG("showroom")}
+        ogImageWidth="1200"
+        ogImageHeight="630"
         ogType="website"
       />
       <div className="min-h-screen bg-gray-50">

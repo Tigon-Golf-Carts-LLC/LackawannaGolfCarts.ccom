@@ -14,7 +14,7 @@ import { useToast } from "@/hooks/use-toast";
 import { MapPin, Phone, Mail, Globe, Clock } from "lucide-react";
 import { contactFormSchema, ContactForm } from "@shared/schema";
 import SEOHead from "@/components/SEOHead";
-import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
+import { getHeroBackgroundStyle, getHeroImageForOG, createBenefitDescription } from "@/utils/backgroundImages";
 
 export default function ContactPage() {
   const { toast } = useToast();
@@ -111,11 +111,13 @@ export default function ContactPage() {
   return (
     <>
       <SEOHead 
-        title="Contact Lackawanna County Golf Carts - Sales & Service"
-        description="Contact Lackawanna County Golf Carts for sales, service, and support. Pocono Pines: 570-643-0152, Scranton: 570-344-4443, PA Main: 1-844-844-6638."
+        title="Contact Lackawanna County Golf Carts"
+        description={createBenefitDescription("Get expert sales, service, and support for all your golf cart needs throughout Lackawanna County, Pennsylvania with multiple convenient locations.")}
         keywords="contact Lackawanna County golf carts, golf cart sales Pennsylvania, Pocono Pines showroom, Scranton golf cart service PA"
         canonicalUrl="https://lackawannagolfcarts.com/contact"
-        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png"
+        ogImage={getHeroImageForOG("contact")}
+        ogImageWidth="1200"
+        ogImageHeight="630"
         ogType="website"
       />
 

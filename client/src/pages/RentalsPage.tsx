@@ -4,7 +4,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import SEOHead from "@/components/SEOHead";
 import { Check, Phone, Users, Car } from "lucide-react";
-import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
+import { getHeroBackgroundStyle, getHeroImageForOG, createBenefitDescription } from "@/utils/backgroundImages";
 
 export default function RentalsPage() {
   const rentalFeatures = [
@@ -201,11 +201,13 @@ export default function RentalsPage() {
   return (
     <>
       <SEOHead 
-        title="Golf Cart Rentals - Lackawanna County Golf Carts PA"
-        description="Rent premium golf carts in Lackawanna County, PA. Daily, weekly, and monthly rental options available with full insurance and delivery service."
+        title="Golf Cart Rentals in Lackawanna County"
+        description={createBenefitDescription("Rent premium electric golf carts throughout Lackawanna County, PA with daily, weekly, and monthly rental options, full insurance and delivery service.")}
         keywords="golf cart rental, Lackawanna County rentals, golf cart hire, Pennsylvania golf cart rental"
         canonicalUrl="https://lackawannagolfcarts.com/rentals"
-        ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png"
+        ogImage={getHeroImageForOG("rentals")}
+        ogImageWidth="1200"
+        ogImageHeight="630"
         ogType="website"
       />
 

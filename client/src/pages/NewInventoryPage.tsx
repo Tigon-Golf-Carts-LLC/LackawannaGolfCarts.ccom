@@ -9,7 +9,7 @@ import { Search, Filter, Star, Phone, MapPin, Clock } from "lucide-react";
 import { Link } from "wouter";
 import SEOHead from "@/components/SEOHead";
 import type { Vehicle } from "@shared/schema";
-import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
+import { getHeroBackgroundStyle, getHeroImageForOG, createBenefitDescription } from "@/utils/backgroundImages";
 
 export default function NewInventoryPage() {
   const [searchTerm, setSearchTerm] = useState("");
@@ -46,11 +46,13 @@ export default function NewInventoryPage() {
   return (
     <>
       <SEOHead 
-        title="Golf Cart Inventory - New & Used | Atlantic County Golf Carts"
-        description="Browse our extensive inventory of new and used golf carts from top brands like DENAGO and EVOLUTION. Find the perfect electric vehicle for your needs in Atlantic County, NJ."
-        keywords="golf cart inventory, new golf carts, used golf carts, DENAGO, EVOLUTION, Atlantic County golf carts"
+        title="Golf Cart Inventory"
+        description={createBenefitDescription("Browse our extensive inventory of premium new and used golf carts from DENAGO and EVOLUTION with expert sales throughout Lackawanna County, PA.")}
+        keywords="golf cart inventory, new golf carts, used golf carts, DENAGO, EVOLUTION, Lackawanna County golf carts"
         canonicalUrl="https://lackawannagolfcarts.com/inventory"
-        ogImage="/attached_assets/a-photograph-of-a-bright-modern-golf-car_iofSws5mRiCxoMwQwuXw4A_Yv-NWBaTQQ6ofRhClJiiIw_1753454023367.png"
+        ogImage={getHeroImageForOG("inventory")}
+        ogImageWidth="1200"
+        ogImageHeight="630"
         ogType="website"
       />
       
