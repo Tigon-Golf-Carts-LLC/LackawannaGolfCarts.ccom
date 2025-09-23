@@ -1,13 +1,16 @@
 import SEOHead from "@/components/SEOHead";
-import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
+import { getHeroBackgroundStyle, createBenefitDescription, getHeroImageForOG } from "@/utils/backgroundImages";
 
 export default function DiversityPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Diversity Policy | Lackawanna County Golf Carts"
-        description="Learn about Lackawanna County Golf Carts' commitment to diversity, equity, and inclusion in our Pennsylvania workplace and customer service practices."
+        title="Diversity & Inclusion Policy"
+        description={createBenefitDescription("Learn about Lackawanna County Golf Carts' commitment to diversity, equity, and inclusion in our Pennsylvania workplace and customer service practices.")}
         keywords="diversity policy, equity inclusion, Lackawanna County golf carts, workplace diversity Pennsylvania"
+        ogImage={getHeroImageForOG("policy-diversity")}
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       
       {/* Hero Section */}

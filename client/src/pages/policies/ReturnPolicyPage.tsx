@@ -1,13 +1,16 @@
 import SEOHead from "@/components/SEOHead";
-import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
+import { getHeroBackgroundStyle, createBenefitDescription, getHeroImageForOG } from "@/utils/backgroundImages";
 
 export default function ReturnPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Return Policy | Lackawanna County Golf Carts"
-        description="Learn about Lackawanna County Golf Carts return policy for golf cart purchases, accessories, and parts. Understand return conditions, timelines, and procedures."
+        title="Return Policy"
+        description={createBenefitDescription("Learn about Lackawanna County Golf Carts return policy for golf cart purchases, accessories, and parts - understand return conditions, timelines, and procedures.")}
         keywords="return policy, golf cart returns, Lackawanna County golf carts, refund policy Pennsylvania"
+        ogImage={getHeroImageForOG("policy-return")}
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       
       {/* Hero Section */}

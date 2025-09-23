@@ -1,13 +1,16 @@
 import SEOHead from "@/components/SEOHead";
-import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
+import { getHeroBackgroundStyle, createBenefitDescription, getHeroImageForOG } from "@/utils/backgroundImages";
 
 export default function TermsConditionsPage() {
   return (
     <>
       <SEOHead 
-        title="Terms & Conditions | Lackawanna County Golf Carts"
-        description="Read the complete terms and conditions for Lackawanna County Golf Carts. Understand your rights and responsibilities when purchasing, renting, or servicing golf carts in Pennsylvania."
+        title="Terms & Conditions"
+        description={createBenefitDescription("Read the complete terms and conditions for Lackawanna County Golf Carts - understand your rights and responsibilities when purchasing, renting, or servicing golf carts in Pennsylvania.")}
         keywords="terms conditions, Lackawanna County golf carts, Pennsylvania golf cart terms, legal agreement"
+        ogImage={getHeroImageForOG("policy-terms")}
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       
       {/* Hero Section */}

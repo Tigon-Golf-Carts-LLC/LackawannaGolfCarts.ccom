@@ -1,13 +1,16 @@
 import SEOHead from "@/components/SEOHead";
-import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
+import { getHeroBackgroundStyle, createBenefitDescription, getHeroImageForOG } from "@/utils/backgroundImages";
 
 export default function StaffingReportPage() {
   return (
     <>
       <SEOHead 
-        title="Staffing Report | Lackawanna County Golf Carts"
-        description="Learn about Lackawanna County Golf Carts' staffing structure, employment practices, and workforce development in Pennsylvania."
+        title="Staffing Report"
+        description={createBenefitDescription("Learn about Lackawanna County Golf Carts' staffing structure, employment practices, and workforce development in Pennsylvania.")}
         keywords="staffing report, employment, Lackawanna County golf carts, workforce Pennsylvania"
+        ogImage={getHeroImageForOG("policy-staffing")}
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       
       {/* Hero Section */}

@@ -1,13 +1,16 @@
 import SEOHead from "@/components/SEOHead";
-import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
+import { getHeroBackgroundStyle, createBenefitDescription, getHeroImageForOG } from "@/utils/backgroundImages";
 
 export default function StoragePolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Storage Policy | Lackawanna County Golf Carts"
-        description="Learn about golf cart storage services and policies at Lackawanna County Golf Carts. Seasonal storage, maintenance, and security information for Pennsylvania customers."
+        title="Storage Policy"
+        description={createBenefitDescription("Learn about golf cart storage services and policies at Lackawanna County Golf Carts - seasonal storage, maintenance, and security information for Pennsylvania customers.")}
         keywords="golf cart storage, storage policy, Lackawanna County storage, Pennsylvania golf cart storage"
+        ogImage={getHeroImageForOG("policy-storage")}
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       
       {/* Hero Section */}

@@ -1,13 +1,16 @@
 import SEOHead from "@/components/SEOHead";
-import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
+import { getHeroBackgroundStyle, createBenefitDescription, getHeroImageForOG } from "@/utils/backgroundImages";
 
 export default function RentalPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Rental Policy | Lackawanna County Golf Carts"
-        description="Complete golf cart rental policy for Lackawanna County Golf Carts. Learn about rental requirements, responsibilities, insurance, and terms for Pennsylvania golf cart rentals."
+        title="Rental Policy"
+        description={createBenefitDescription("Complete golf cart rental policy for Lackawanna County Golf Carts - learn about rental requirements, responsibilities, insurance, and terms for Pennsylvania golf cart rentals.")}
         keywords="rental policy, golf cart rental, Lackawanna County rentals, Pennsylvania golf cart rental policy"
+        ogImage={getHeroImageForOG("policy-rental")}
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       
       {/* Hero Section */}

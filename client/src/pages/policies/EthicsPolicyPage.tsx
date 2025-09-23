@@ -1,13 +1,16 @@
 import SEOHead from "@/components/SEOHead";
-import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
+import { getHeroBackgroundStyle, createBenefitDescription, getHeroImageForOG } from "@/utils/backgroundImages";
 
 export default function EthicsPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Ethics Policy | Lackawanna County Golf Carts"
-        description="Learn about Lackawanna County Golf Carts' code of ethics and business conduct standards for employees, customers, and partners in Pennsylvania."
+        title="Ethics Policy"
+        description={createBenefitDescription("Learn about Lackawanna County Golf Carts' code of ethics and business conduct standards for employees, customers, and partners in Pennsylvania.")}
         keywords="ethics policy, business ethics, Lackawanna County golf carts, code of conduct Pennsylvania"
+        ogImage={getHeroImageForOG("policy-ethics")}
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       
       {/* Hero Section */}

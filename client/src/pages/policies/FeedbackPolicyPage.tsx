@@ -1,13 +1,16 @@
 import SEOHead from "@/components/SEOHead";
-import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
+import { getHeroBackgroundStyle, createBenefitDescription, getHeroImageForOG } from "@/utils/backgroundImages";
 
 export default function FeedbackPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Feedback Policy | Lackawanna County Golf Carts"
-        description="Learn how to provide feedback to Lackawanna County Golf Carts. Our commitment to customer feedback, review process, and continuous improvement in Pennsylvania."
+        title="Feedback Policy"
+        description={createBenefitDescription("Learn how to provide feedback to Lackawanna County Golf Carts - our commitment to customer feedback, review process, and continuous improvement in Pennsylvania.")}
         keywords="feedback policy, customer feedback, Lackawanna County golf carts, customer service policy"
+        ogImage={getHeroImageForOG("policy-feedback")}
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       
       {/* Hero Section */}

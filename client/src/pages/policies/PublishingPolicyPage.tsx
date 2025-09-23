@@ -1,13 +1,16 @@
 import SEOHead from "@/components/SEOHead";
-import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
+import { getHeroBackgroundStyle, createBenefitDescription, getHeroImageForOG } from "@/utils/backgroundImages";
 
 export default function PublishingPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Publishing Policy | Lackawanna County Golf Carts"
-        description="Learn about Lackawanna County Golf Carts' content publishing standards, guidelines for user-generated content, and editorial policies for our Pennsylvania website."
+        title="Publishing Policy"
+        description={createBenefitDescription("Learn about Lackawanna County Golf Carts' content publishing standards, guidelines for user-generated content, and editorial policies for our Pennsylvania website.")}
         keywords="publishing policy, content policy, Lackawanna County golf carts, editorial guidelines"
+        ogImage={getHeroImageForOG("policy-publishing")}
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       
       {/* Hero Section */}

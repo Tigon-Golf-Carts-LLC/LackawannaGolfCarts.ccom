@@ -1,12 +1,16 @@
 import SEOHead from '@/components/SEOHead';
+import { createBenefitDescription, getHeroImageForOG } from '@/utils/backgroundImages';
 
-export function PrivacyPolicyPage() {
+export default function PrivacyPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Privacy Policy | Lackawanna County Golf Carts"
-        description="Privacy Policy for Lackawanna County Golf Carts. Learn how we collect, use, and protect your personal information when you visit our website or purchase golf carts."
+        title="Privacy Policy"
+        description={createBenefitDescription("Privacy Policy for Lackawanna County Golf Carts - learn how we collect, use, and protect your personal information when you visit our website or purchase golf carts.")}
         keywords="privacy policy, data protection, personal information, Lackawanna County Golf Carts"
+        ogImage={getHeroImageForOG("policy-privacy")}
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       <div className="min-h-screen bg-gray-50 py-12">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">

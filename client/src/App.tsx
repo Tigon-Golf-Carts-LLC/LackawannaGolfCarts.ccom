@@ -22,7 +22,7 @@ import NewServicesPage from "@/pages/NewServicesPage";
 import NewAboutPage from "@/pages/NewAboutPage";
 import EcoImpactPage from "@/pages/EcoImpactPage";
 
-import { PrivacyPolicyPage } from "@/pages/PrivacyPolicyPage";
+import PrivacyPolicyPage from "@/pages/PrivacyPolicyPage";
 import { TermsOfServicePage } from "@/pages/TermsOfServicePage";
 
 // Policy Pages

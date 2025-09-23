@@ -1,13 +1,16 @@
 import SEOHead from "@/components/SEOHead";
-import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
+import { getHeroBackgroundStyle, createBenefitDescription, getHeroImageForOG } from "@/utils/backgroundImages";
 
 export default function CorrectionsPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Corrections Policy | Lackawanna County Golf Carts"
-        description="Learn about Lackawanna County Golf Carts' commitment to accuracy and our process for handling corrections to published content and information."
+        title="Corrections Policy"
+        description={createBenefitDescription("Learn about Lackawanna County Golf Carts' commitment to accuracy and our process for handling corrections to published content and information.")}
         keywords="corrections policy, content accuracy, Lackawanna County golf carts, information corrections"
+        ogImage={getHeroImageForOG("policy-corrections")}
+        ogImageWidth="1200"
+        ogImageHeight="630"
       />
       
       {/* Hero Section */}
