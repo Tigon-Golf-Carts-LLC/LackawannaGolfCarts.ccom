@@ -1,3 +1,5 @@
+import { getAbsoluteUrl } from "@/utils/urlHelpers";
+
 interface BrandSchemaProps {
   name: string;
   description: string;
@@ -29,7 +31,7 @@ export default function BrandSchema({
     "@type": "Brand",
     "name": name,
     "description": description,
-    "url": url,
+    "url": getAbsoluteUrl(url),
     ...(logo && { 
       "logo": {
         "@type": "ImageObject",
@@ -46,7 +48,7 @@ export default function BrandSchema({
           "@type": "Product",
           "name": product.name,
           "description": product.description,
-          "url": product.url
+          "url": getAbsoluteUrl(product.url)
         },
         ...(product.price && { "price": product.price, "priceCurrency": "USD" })
       }))

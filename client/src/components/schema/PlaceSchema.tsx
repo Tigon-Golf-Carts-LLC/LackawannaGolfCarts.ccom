@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { getAbsoluteUrl } from "@/utils/urlHelpers";
 
 interface PlaceSchemaProps {
   name: string;
@@ -55,7 +56,7 @@ export default function PlaceSchema({
         }
       }),
       ...(telephone && { "telephone": telephone }),
-      ...(url && { "url": url }),
+      ...(url && { "url": getAbsoluteUrl(url) }),
       ...(containedInPlace && {
         "containedInPlace": {
           "@type": containedInPlace.type,

@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { getAbsoluteUrl, getOgImageUrl } from "@/utils/urlHelpers";
 
 interface ProductSchemaProps {
   name: string;
@@ -57,7 +58,7 @@ export default function ProductSchema({
       "description": description,
       "image": {
         "@type": "ImageObject",
-        "url": `https://lackawannagolfcarts.com/attached_assets/${image}`,
+        "url": image.startsWith('http') ? image : getOgImageUrl(`/attached_assets/${image}`),
         "width": 800,
         "height": 600
       },
@@ -66,7 +67,7 @@ export default function ProductSchema({
       ...(sku && { "sku": sku }),
       ...(mpn && { "mpn": mpn }),
       ...(gtin && { "gtin": gtin }),
-      ...(url && { "url": url }),
+      ...(url && { "url": getAbsoluteUrl(url) }),
       "manufacturer": {
         "@type": "Organization",
         "name": brand
