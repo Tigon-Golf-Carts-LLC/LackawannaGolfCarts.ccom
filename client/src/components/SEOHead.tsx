@@ -52,13 +52,14 @@ export default function SEOHead({
 
     // Set canonical URL
     if (canonicalUrl) {
+      const absoluteCanonicalUrl = getAbsoluteUrl(canonicalUrl);
       const canonicalLink = document.querySelector('link[rel="canonical"]');
       if (canonicalLink) {
-        canonicalLink.setAttribute("href", canonicalUrl);
+        canonicalLink.setAttribute("href", absoluteCanonicalUrl);
       } else {
         const link = document.createElement("link");
         link.rel = "canonical";
-        link.href = canonicalUrl;
+        link.href = absoluteCanonicalUrl;
         document.head.appendChild(link);
       }
     }

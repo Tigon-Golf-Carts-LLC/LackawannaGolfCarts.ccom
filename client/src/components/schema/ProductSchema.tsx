@@ -58,7 +58,7 @@ export default function ProductSchema({
       "description": description,
       "image": {
         "@type": "ImageObject",
-        "url": image.startsWith('http') ? image : getOgImageUrl(`/attached_assets/${image}`),
+        "url": image.startsWith('http') ? image : getOgImageUrl(image.startsWith('/') ? image : `/attached_assets/${image}`),
         "width": 800,
         "height": 600
       },
