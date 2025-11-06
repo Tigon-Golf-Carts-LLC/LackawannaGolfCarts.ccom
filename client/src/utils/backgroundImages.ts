@@ -74,9 +74,11 @@ export function getCTABackgroundStyle(seed: string): React.CSSProperties {
 
 /**
  * Extracts just the image URL from a hero background style for use in Open Graph metadata
+ * Returns an absolute URL for proper SEO and social media sharing
  */
 export function getHeroImageForOG(seed: string): string {
-  return getRandomBackgroundImage(seed);
+  const relativePath = getRandomBackgroundImage(seed);
+  return `https://lackawannagolfcarts.com${relativePath}`;
 }
 
 /**

@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { getAbsoluteUrl, getOgImageUrl } from "@/utils/urlHelpers";
 
 interface SEOHeadProps {
   title: string;
@@ -101,13 +102,13 @@ export default function SEOHead({
     updateOGTag("og:title", title);
     updateOGTag("og:description", description);
     updateOGTag("og:type", ogType);
-    updateOGTag("og:image", `https://lackawannagolfcarts.com${ogImage}`);
+    updateOGTag("og:image", getOgImageUrl(ogImage));
     updateOGTag("og:image:width", ogImageWidth);
     updateOGTag("og:image:height", ogImageHeight);
     updateOGTag("og:site_name", "Lackawanna County Golf Carts");
     updateOGTag("og:locale", "en_US");
     if (canonicalUrl) {
-      updateOGTag("og:url", canonicalUrl);
+      updateOGTag("og:url", getAbsoluteUrl(canonicalUrl));
     }
 
     // Twitter Card tags
@@ -126,7 +127,7 @@ export default function SEOHead({
     updateTwitterTag("twitter:card", "summary_large_image");
     updateTwitterTag("twitter:title", title);
     updateTwitterTag("twitter:description", description);
-    updateTwitterTag("twitter:image", `https://lackawannagolfcarts.com${ogImage}`);
+    updateTwitterTag("twitter:image", getOgImageUrl(ogImage));
     updateTwitterTag("twitter:site", "@lehighgolfcarts");
     updateTwitterTag("twitter:creator", "@lehighgolfcarts");
 
@@ -145,9 +146,9 @@ export default function SEOHead({
         },
         "telephone": "1-844-844-6638",
         "email": "info@lackawannagolfcarts.com",
-        "url": canonicalUrl,
-        "logo": "https://lackawannagolfcarts.com/attached_assets/Lackawanna County Golf Carts_1753809066045.png",
-        "image": `https://lackawannagolfcarts.com${ogImage}`,
+        "url": getAbsoluteUrl(canonicalUrl || "/"),
+        "logo": getAbsoluteUrl("/attached_assets/Lackawanna County Golf Carts_1753809066045.png"),
+        "image": getOgImageUrl(ogImage),
         "serviceArea": {
           "@type": "GeoCircle",
           "geoMidpoint": {
